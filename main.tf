@@ -11,8 +11,8 @@
 // limitations under the License.
 
 module "aks" {
-  source  = "Azure/aks/azurerm"
-  version = "~> 9.1"
+  # Azure/aks/azurerm was removed from the public registry and its repository archived.
+  source = "git::https://github.com/Azure/terraform-azurerm-aks.git?ref=9.4.1"
 
   resource_group_name             = var.resource_group_name
   location                        = var.location

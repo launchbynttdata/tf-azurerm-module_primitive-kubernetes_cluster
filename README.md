@@ -127,7 +127,7 @@ If `make check` target is successful, developer is good to commit the code to pr
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_aks"></a> [aks](#module\_aks) | Azure/aks/azurerm | ~> 9.1 |
+| <a name="module_aks"></a> [aks](#module\_aks) | git::https://github.com/Azure/terraform-azurerm-aks.git | 9.4.1 |
 
 ## Resources
 
